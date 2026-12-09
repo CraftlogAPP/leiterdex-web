@@ -62,6 +62,10 @@ Für Leiterprüfer.
 - [Google Play](https://play.google.com/store/apps/details?id=com.leiterdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Leiterprüfung: Prüfprotokoll online ausfüllen](https://leiterdex.dexware.app/leiter-pruefprotokoll-online.html): Leiterprüfung dokumentieren: Prüfprotokoll für Leitern und Tritte gratis online, 12 Prüfpunkte angelehnt an DGUV Information 208-016, PDF. Ohne Konto.
+
 ## Ratgeber
 
 - [Arbeiten auf Leitern: 2-m- und 5-m-Regel](https://leiterdex.dexware.app/ratgeber-arbeiten-auf-leitern.html): Wann darf auf Leitern gearbeitet werden? Bis 2 m Standhöhe, bis 5 m nur kurz (max. 2 Stunden), Stufen statt Sprossen: TRBS 2121-2 verständlich erklärt, mit FAQ.

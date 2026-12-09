@@ -1,6 +1,6 @@
 # LeiterDex
 
-> LeiterDex ist eine App von Dexware. Die App für Leiterprüfer und befähigte Personen: Leitern und Tritte nach DGUV Information 208-016 prüfen, Mängel per Ampel, PDF-Bericht. Gratis starten. Android-App bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
+> LeiterDex ist eine App von Dexware. Die App für Leiterprüfer und befähigte Personen: Leitern und Tritte angelehnt an DGUV Information 208-016 prüfen, Mängel per Ampel, PDF-Bericht. Gratis starten. Android-App bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://leiterdex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
@@ -37,6 +37,7 @@ Für Leiterprüfer.
 
 ## Was LeiterDex nicht ist
 
+- Keine Behörden-App: LeiterDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die befähigte Person: LeiterDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. Die Prüfung führt eine befähigte Person durch.
 - Keine Rechtsberatung: Die Ratgeber von LeiterDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft LeiterDex im Browser (Leitern und Tritte prüfen — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.

@@ -70,7 +70,7 @@ Für Leiterprüfer.
 ## Ratgeber
 
 - [Arbeiten auf Leitern: 2-m- und 5-m-Regel](https://leiterdex.dexware.app/ratgeber-arbeiten-auf-leitern.html): Wann darf auf Leitern gearbeitet werden? Bis 2 m Standhöhe, bis 5 m nur kurz (max. 2 Stunden), Stufen statt Sprossen: TRBS 2121-2 verständlich erklärt, mit FAQ.
-- [Leiterprüfung: befähigte Person, Fristen, Doku](https://leiterdex.dexware.app/ratgeber-leiterpruefung.html): Befähigte Person zur Prüfung von Leitern und Tritten: wer das ist, wie oft geprüft wird, wie die Dokumentation aussieht. BetrSichV, TRBS, Checkliste.
+- [Befähigte Person für Leitern: Wer darf prüfen?](https://leiterdex.dexware.app/ratgeber-leiterpruefung.html): Befähigte Person zur Prüfung von Leitern und Tritten: wer das sein darf, Muster für die Beauftragung, Prüffristen und Dokumentation nach BetrSichV.
 - [Leiter-Prüfprotokoll: Vorlage und Pflichtangaben](https://leiterdex.dexware.app/ratgeber-pruefprotokoll-vorlage.html): Prüfprotokoll für Leitern und Tritte: Pflichtangaben nach § 14 Abs. 7 BetrSichV, ausgefülltes Muster, die 12 Prüfpunkte und eine kostenlose PDF-Vorlage.
 
 ## Rechtliches
